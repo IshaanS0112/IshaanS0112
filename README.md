@@ -1,7 +1,7 @@
 <a href="https://ishaansingh.vercel.app">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-    <img alt="Ishaan Singh. I build systems where the numbers have to hold up." src="assets/header-light.svg" width="100%">
+    <img alt="Ishaan Singh. Backend, AI, ML, Cloud, Product. Illustrated with headphones on, now playing Playboi Carti and Drake." src="assets/header-light.svg" width="100%">
   </picture>
 </a>
 
