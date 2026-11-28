@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="Ishaan Singh. Backend, AI, ML, Cloud, Product. Now playing: Playboi Carti, Drake.">
+<style>
+
+.ch-bob{transform-box:view-box;transform-origin:200px 300px;animation:ch-bob .72s ease-in-out infinite}
+@keyframes ch-bob{0%,100%{transform:rotate(-1.4deg) translateY(0)}50%{transform:rotate(1.4deg) translateY(2px)}}
+.ch-blink{transform-box:fill-box;transform-origin:center;animation:ch-blink 4.6s infinite}
+@keyframes ch-blink{0%,93%,100%{transform:scaleY(1)}96%{transform:scaleY(.12)}}
+.ch-note{opacity:0;animation:ch-note 2.9s ease-out infinite}
+@keyframes ch-note{0%{opacity:0;transform:translate(0,0) rotate(0)}15%{opacity:1}100%{opacity:0;transform:translate(26px,-90px) rotate(14deg)}}
+.ch-note.l{animation-name:ch-note-l}
+@keyframes ch-note-l{0%{opacity:0;transform:translate(0,0)}15%{opacity:1}100%{opacity:0;transform:translate(-30px,-84px) rotate(-12deg)}}
+.ch-eq rect{transform-box:fill-box;transform-origin:bottom;animation:ch-eq .9s ease-in-out infinite}
+@keyframes ch-eq{0%,100%{transform:scaleY(.35)}50%{transform:scaleY(1)}}
+[data-music="off"] .ch-bob,[data-music="off"] .ch-eq rect{animation-play-state:paused}
+[data-music="off"] .ch-note{display:none}
+@media (prefers-reduced-motion:reduce){.ch-bob,.ch-blink,.ch-note,.ch-eq rect{animation:none}.ch-note{opacity:0}}
+
+.w{fill-opacity:.28;animation:w 7s ease-in-out infinite}
+@keyframes w{0%,4%{fill-opacity:.28}8%,18%{fill-opacity:1}24%,100%{fill-opacity:.28}}
+.ar{opacity:0;animation:ar 6s ease-in-out infinite}.ar0{opacity:1}
+@keyframes ar{0%{opacity:0}6%,44%{opacity:1}50%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.w{animation:none;fill-opacity:1}.ar{animation:none}}
+</style>
+<rect width="1200" height="420" rx="22" fill="#000000"/>
+<rect x=".5" y=".5" width="1199" height="419" rx="22" fill="none" stroke="#2C2C2E"/>
+<radialGradient id="glow-dark" cx="0.5" cy="0.6" r="0.5"><stop offset="0" stop-color="#2997FF" stop-opacity="0.22"/><stop offset="1" stop-color="#2997FF" stop-opacity="0"/></radialGradient>
+<ellipse cx="930" cy="250" rx="300" ry="200" fill="url(#glow-dark)"/>
+
+<text x="54" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#A1A1A6">Hi, I'm</text>
+<text x="48" y="190" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="86" font-weight="700" letter-spacing="-3.5" fill="#F5F5F7">Ishaan Singh.</text>
+<text x="52" y="246" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="#F5F5F7"><tspan class="w" style="animation-delay:0.0s">Backend.</tspan> <tspan class="w" style="animation-delay:1.4s">AI.</tspan> <tspan class="w" style="animation-delay:2.8s">ML.</tspan> <tspan class="w" style="animation-delay:4.2s">Cloud.</tspan> <tspan class="w" style="animation-delay:5.6s">Product.</tspan></text>
+
+<g>
+  <rect x="52" y="290" width="270" height="56" rx="28" fill="#161617" stroke="#2C2C2E"/>
+  <circle cx="86" cy="318" r="18" fill="#F5F5F7"/>
+  <rect x="80" y="310" width="4" height="16" rx="1.5" fill="#000000"/><rect x="88" y="310" width="4" height="16" rx="1.5" fill="#000000"/>
+  <text x="122" y="311" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#6E6E73">NOW PLAYING</text>
+  <text class="ar ar0" style="animation-delay:0s" x="122" y="330" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#F5F5F7">Playboi Carti</text><text class="ar ar1" style="animation-delay:3s" x="122" y="330" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#F5F5F7">Drake</text>
+  <g class="ch-eq"><rect x="290" y="304" width="4" height="22" rx="2" fill="#2997FF" style="animation-delay:0s"/><rect x="297" y="304" width="4" height="22" rx="2" fill="#2997FF" style="animation-delay:0.15s"/><rect x="304" y="304" width="4" height="22" rx="2" fill="#2997FF" style="animation-delay:0.3s"/><rect x="311" y="304" width="4" height="22" rx="2" fill="#2997FF" style="animation-delay:0.44999999999999996s"/></g>
+</g>
+<text x="54" y="386" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#6E6E73">B.E. Computer Engineering, Thapar '27 · open to internships &amp; grad roles</text>
+
+<g transform="translate(762 18) scale(0.84)" style="color:#A1A1A6">
+
+<g style="color:#A1A1A6">
+  <g class="ch-note " style="animation-delay:0s"><g transform="translate(282 150)"><ellipse cx="0" cy="0" rx="7" ry="5.2" transform="rotate(-20)" fill="currentColor"/><rect x="5" y="-26" width="2.6" height="26" fill="currentColor"/><path d="M7.6 -26 q10 4 9 14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></g></g><g class="ch-note " style="animation-delay:1.1s"><g transform="translate(296 176)"><ellipse cx="0" cy="0" rx="7" ry="5.2" transform="rotate(-20)" fill="currentColor"/><rect x="5" y="-26" width="2.6" height="26" fill="currentColor"/><path d="M7.6 -26 q10 4 9 14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></g></g><g class="ch-note l" style="animation-delay:0.55s"><g transform="translate(118 160)"><ellipse cx="0" cy="0" rx="7" ry="5.2" transform="rotate(-20)" fill="currentColor"/><rect x="5" y="-26" width="2.6" height="26" fill="currentColor"/><path d="M7.6 -26 q10 4 9 14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></g></g><g class="ch-note l" style="animation-delay:1.7s"><g transform="translate(104 186)"><ellipse cx="0" cy="0" rx="7" ry="5.2" transform="rotate(-20)" fill="currentColor"/><rect x="5" y="-26" width="2.6" height="26" fill="currentColor"/><path d="M7.6 -26 q10 4 9 14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></g></g>
+</g>
+<!-- torso: oversized black tee, original rap-tour style print -->
+<path d="M58 480 L66 372 Q76 306 148 292 L252 292 Q324 306 334 372 L342 480 Z" fill="#141416" stroke="#3A3A3C" stroke-width="2"/>
+<path d="M150 292 Q200 318 250 292" fill="#9C6341"/>
+<path d="M146 292 Q200 324 254 292" fill="none" stroke="#2A2A2E" stroke-width="8" stroke-linecap="round"/>
+<g transform="translate(200 346) scale(.9)" fill="#E0242F">
+  <path d="M0 -34 L6 -12 L28 -12 L10 2 L17 24 L0 10 L-17 24 L-10 2 L-28 -12 L-6 -12 Z" opacity=".95"/>
+  <path d="M-58 -26 l4 10 l10 2 l-8 6 l2 10 l-8 -6 l-8 6 l2 -10 l-8 -6 l10 -2 Z" opacity=".8"/>
+  <path d="M54 -30 l3 8 l8 1 l-6 5 l2 8 l-7 -5 l-7 5 l2 -8 l-6 -5 l8 -1 Z" opacity=".8"/>
+  <circle cx="-40" cy="14" r="3"/><circle cx="44" cy="10" r="2.4"/><circle cx="-24" cy="-38" r="2"/><circle cx="30" cy="-44" r="2.6"/>
+  <text x="0" y="44" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" font-weight="800" letter-spacing="3" fill="#E0242F">NIGHT SHIFT</text>
+  <text x="0" y="60" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="8.5" font-weight="700" letter-spacing="2.4" fill="#8E1B22">DEBUG TOUR · &#8217;27</text>
+</g>
+<!-- upper arms (sleeves) -->
+<path d="M92 336 Q74 380 92 424" fill="none" stroke="#3A3A3C" stroke-width="60" stroke-linecap="round"/>
+<path d="M308 336 Q326 380 308 424" fill="none" stroke="#3A3A3C" stroke-width="60" stroke-linecap="round"/>
+<path d="M92 336 Q74 380 92 424" fill="none" stroke="#141416" stroke-width="56" stroke-linecap="round"/>
+<path d="M308 336 Q326 380 308 424" fill="none" stroke="#141416" stroke-width="56" stroke-linecap="round"/>
+<path d="M66 404 Q92 418 118 404" fill="none" stroke="#2A2A2E" stroke-width="3"/>
+<path d="M282 404 Q308 418 334 404" fill="none" stroke="#2A2A2E" stroke-width="3"/>
+<!-- crossed forearms -->
+<path d="M96 428 Q170 474 296 432" fill="none" stroke="#9C6341" stroke-width="44" stroke-linecap="round"/>
+<path d="M304 424 Q230 470 104 440" fill="none" stroke="#B87A4F" stroke-width="44" stroke-linecap="round"/>
+<path d="M118 446 Q190 470 286 430" fill="none" stroke="#C98D60" stroke-width="5" opacity=".35" stroke-linecap="round"/>
+<rect x="252" y="422" width="22" height="34" rx="6" fill="#1C1C1E" transform="rotate(-18 263 439)"/>
+<rect x="256" y="428" width="14" height="20" rx="3" fill="#2C2C2E" transform="rotate(-18 263 439)"/>
+
+<g class="ch-bob">
+  <!-- neck -->
+  <path d="M176 236 L176 296 Q200 312 224 296 L224 236 Z" fill="#9C6341"/>
+  <!-- head -->
+  <ellipse cx="200" cy="190" rx="62" ry="72" fill="#B87A4F"/>
+  <!-- beard and stubble, kept inside the jaw -->
+  <clipPath id="hdr-dark-face"><ellipse cx="200" cy="190" rx="62" ry="72"/></clipPath>
+  <g clip-path="url(#hdr-dark-face)">
+    <path d="M132 204 Q148 240 176 244 Q200 238 224 244 Q252 240 268 204 L268 270 L132 270 Z" fill="#2A1C14" opacity=".26"/>
+    <path d="M140 226 Q156 262 200 266 Q244 262 260 226 L268 270 L132 270 Z" fill="#2A1C14" opacity=".18"/>
+  </g>
+  <path d="M184 232 Q200 227 216 232" fill="none" stroke="#2A1C14" stroke-width="3.2" stroke-linecap="round" opacity=".42"/>
+  <path d="M183 245 Q200 256 217 245" fill="none" stroke="#5C2F1E" stroke-width="3.2" stroke-linecap="round"/>
+  <!-- nose -->
+  <path d="M198 200 Q192 218 198 222 Q204 224 208 220" fill="none" stroke="#9C6341" stroke-width="2.6" stroke-linecap="round"/>
+  <!-- eyes, brows, glasses -->
+  <ellipse class="ch-blink" cx="177" cy="196" rx="5" ry="5.6" fill="#1C1C1E"/>
+  <ellipse class="ch-blink" cx="223" cy="196" rx="5" ry="5.6" fill="#1C1C1E"/>
+  <path d="M160 176 Q176 168 190 176" fill="none" stroke="#2A1C14" stroke-width="5" stroke-linecap="round"/>
+  <path d="M210 176 Q224 168 240 176" fill="none" stroke="#2A1C14" stroke-width="5" stroke-linecap="round"/>
+  <rect x="154" y="182" width="42" height="29" rx="8" fill="rgba(255,255,255,0.10)" stroke="#2B2B2E" stroke-width="3.6"/>
+  <rect x="204" y="182" width="42" height="29" rx="8" fill="rgba(255,255,255,0.10)" stroke="#2B2B2E" stroke-width="3.6"/>
+  <path d="M196 192 Q200 188 204 192" fill="none" stroke="#2B2B2E" stroke-width="3.2"/>
+  <line x1="154" y1="190" x2="140" y2="186" stroke="#2B2B2E" stroke-width="3.2"/>
+  <line x1="246" y1="190" x2="260" y2="186" stroke="#2B2B2E" stroke-width="3.2"/>
+  <!-- hair: middle part, curtains to both sides -->
+  <path d="M136 184 Q112 126 150 94 Q188 64 240 74 Q290 92 266 184 Q262 160 250 146 Q232 140 212 126 L200 116 L188 126 Q168 140 150 146 Q140 160 136 184 Z" fill="#2A1C14"/>
+  <path d="M200 112 Q178 120 162 134 Q148 148 144 166 Q154 148 172 144 Q190 138 200 124 Z" fill="#3D2A1E"/>
+  <path d="M200 112 Q222 120 238 134 Q252 148 256 166 Q246 148 228 144 Q210 138 200 124 Z" fill="#3D2A1E"/>
+  <path d="M200 84 L200 120" stroke="#9C6341" stroke-width="2.2" opacity=".55"/>
+  <path d="M190 92 Q164 104 152 130 M210 92 Q236 104 248 130 M178 86 Q150 96 140 118 M222 86 Q250 96 260 118" fill="none" stroke="#3D2A1E" stroke-width="2.6" stroke-linecap="round" opacity=".85"/>
+  <!-- headphones -->
+  <path d="M128 200 Q124 84 200 80 Q276 84 272 200" fill="none" stroke="#C7C7CC" stroke-width="14" stroke-linecap="round"/>
+  <path d="M128 200 Q124 84 200 80 Q276 84 272 200" fill="none" stroke="#E8E8ED" stroke-width="9" stroke-linecap="round"/>
+  <rect x="112" y="168" width="32" height="62" rx="15" fill="#E8E8ED" stroke="#C7C7CC" stroke-width="2"/>
+  <rect x="256" y="168" width="32" height="62" rx="15" fill="#E8E8ED" stroke="#C7C7CC" stroke-width="2"/>
+  <rect x="136" y="174" width="10" height="50" rx="5" fill="#3A3A3C"/>
+  <rect x="254" y="174" width="10" height="50" rx="5" fill="#3A3A3C"/>
+</g>
+</g>
+</svg>

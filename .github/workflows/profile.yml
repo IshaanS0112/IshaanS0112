@@ -1,0 +1,57 @@
+name: Refresh profile
+
+on:
+  schedule:
+    - cron: "17 3 * * *" # daily, 08:47 IST
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/**", "data/**", "package*.json", ".github/workflows/profile.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile
+  cancel-in-progress: true
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Build header, cards, skills and stats
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          npm ci
+          node scripts/build.mjs
+          node scripts/skills.mjs
+          node scripts/stats.mjs
+      - name: Commit if changed
+        run: |
+          if git diff --quiet -- assets; then echo "No changes"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets
+          git commit -m "chore: refresh profile stats"
+          git push
+
+  snake:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake.svg?color_snake=#1D3FD8&color_dots=#EFEDE6,#C7D0F7,#8EA1EF,#5570E3,#1D3FD8
+            dist/snake-dark.svg?color_snake=#C6F432&color_dots=#171A1F,#3A4714,#62791B,#93B524,#C6F432
+      - uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

@@ -1,0 +1,12 @@
+{
+  "name": "ishaans0112-profile",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs && node scripts/skills.mjs",
+    "stats": "node scripts/stats.mjs"
+  },
+  "dependencies": {
+    "simple-icons": "^16.0.0"
+  }
+}

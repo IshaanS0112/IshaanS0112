@@ -1,0 +1,433 @@
+[
+  {
+    "slug": "vigil",
+    "name": "VIGIL",
+    "domain": "Computer vision · IoT",
+    "claim": "Campus vehicle monitoring from drone video, RFID gates and parking cameras. Speeding alerts reach the nearest guard in 0.23 s.",
+    "roles": {
+      "ml": "YOLO + ByteTrack speed estimation from drone video: median error 3.3 → 0.6 km/h, detection recall 76% → 84%.",
+      "ai": "Vision pipeline that turns drone video into speeding alerts for the 3 nearest on-duty guards in 0.23 s.",
+      "backend": "Three subsystems on one Supabase Postgres with row-level security; a database trigger dispatches alerts in 0.23 s median.",
+      "pm": "Software lead on a 4-person team across three user groups (drivers, guards, admins), with privacy designed in from day one.",
+      "cloud": "Edge-to-cloud pipeline with offline queues and sync: 0 scans lost in a 2-minute network outage."
+    },
+    "stack": [
+      "Python",
+      "YOLO",
+      "ByteTrack",
+      "OpenCV",
+      "Supabase",
+      "Flutter",
+      "ESP32",
+      "LoRa"
+    ],
+    "repo": "https://github.com/anmolol117/VIGIL_Capstone",
+    "featured": true,
+    "metrics": [
+      {
+        "value": "0.6 km/h",
+        "label": "median speed error (was 3.3)",
+        "short": "median speed error"
+      },
+      {
+        "value": "0.23 s",
+        "label": "alert to nearest guard",
+        "short": "alert to guard"
+      },
+      {
+        "value": "84%",
+        "label": "detection recall (was 76%)",
+        "short": "detection recall"
+      },
+      {
+        "value": "34.1 fps",
+        "label": "yolo11s at 1280 px, M4 Pro",
+        "short": "yolo11s, M4 Pro"
+      }
+    ]
+  },
+  {
+    "slug": "aquasph",
+    "name": "AquaSPH",
+    "domain": "Simulation platform",
+    "claim": "Fluid solver with bit-identical output at any thread count. Repeat runs come back in 15 ms instead of 11 s.",
+    "roles": {
+      "backend": "Go job platform with leases and fencing tokens: 2,852 req/s reads at p99 20 ms, and jobs survive kill -9.",
+      "cloud": "Multi-tenant service that recovered from two kill -9s and serves repeat jobs from a content-addressed cache in 15 ms."
+    },
+    "stack": [
+      "C++17",
+      "OpenMP",
+      "Go",
+      "PostgreSQL",
+      "Next.js",
+      "WebGL",
+      "Blender"
+    ],
+    "repo": "https://github.com/IshaanS0112/AquaSPH",
+    "featured": true,
+    "metrics": [
+      {
+        "value": "3.49×",
+        "label": "speedup on 4 cores"
+      },
+      {
+        "value": "15 ms",
+        "label": "cache hit vs 11 s run"
+      },
+      {
+        "value": "2,852",
+        "label": "req/s reads at p99 20 ms",
+        "short": "req/s at p99 20 ms"
+      },
+      {
+        "value": "229",
+        "label": "tests (C++, Go, web)"
+      }
+    ]
+  },
+  {
+    "slug": "tradearenax",
+    "name": "TradeArenaX",
+    "domain": "Trading simulation",
+    "claim": "Event-driven order-book engine with per-agent latency. Every run checks that money is conserved, to 1e-13.",
+    "roles": {
+      "backend": "Event-driven matching engine with per-agent latency: ~4,000 steps/s, 555 tests, PnL conserved to 1e-13 on every run.",
+      "ml": "Separates real signal from luck across Monte Carlo parameter sweeps with Deflated Sharpe and overfitting probability."
+    },
+    "stack": [
+      "Python",
+      "FastAPI",
+      "React",
+      "PostgreSQL",
+      "NumPy"
+    ],
+    "repo": "https://github.com/IshaanS0112/TradeArenaX",
+    "featured": false,
+    "metrics": [
+      {
+        "value": "555",
+        "label": "tests passing"
+      },
+      {
+        "value": "~1e-13",
+        "label": "PnL conservation residual",
+        "short": "PnL residual"
+      },
+      {
+        "value": "~4,000",
+        "label": "steps/s with 5 desks"
+      },
+      {
+        "value": "154",
+        "label": "latency races recorded"
+      }
+    ]
+  },
+  {
+    "slug": "opsforge-nexus",
+    "name": "OpsForge Nexus",
+    "domain": "SRE platform",
+    "claim": "Canary rollouts on a real Kubernetes cluster, gated by SLO burn rates. Injected faults caught in 5.5–13.7 s.",
+    "roles": {
+      "cloud": "Canary rollouts on Kubernetes gated by SLO burn rates, with automatic rollback. Injected faults caught in 5.5–13.7 s.",
+      "ml": "Unsupervised anomaly detection (z-score, STL, Isolation Forest) with 2-of-3 consensus to cut false alarms.",
+      "backend": "A 5-second control loop on FastAPI + Postgres that decides whether to promote or roll back each release.",
+      "pm": "Turns reliability into decisions: DORA delivery metrics, SLO compliance and the business cost of each incident."
+    },
+    "stack": [
+      "Python",
+      "FastAPI",
+      "Kubernetes",
+      "PostgreSQL",
+      "React 19",
+      "scikit-learn"
+    ],
+    "repo": "https://github.com/IshaanS0112/OpsForge-Nexus",
+    "featured": true,
+    "metrics": [
+      {
+        "value": "5.5–13.7 s",
+        "label": "chaos-drill detection"
+      },
+      {
+        "value": "6",
+        "label": "services on a real cluster",
+        "short": "services on k8s"
+      },
+      {
+        "value": "153",
+        "label": "tests"
+      },
+      {
+        "value": "14.4×",
+        "label": "fastest burn-rate alarm"
+      }
+    ]
+  },
+  {
+    "slug": "astrasynth",
+    "name": "AstraSynth",
+    "domain": "Robotics planning",
+    "claim": "Rover route repairs with 97–99% fewer node expansions than replanning from scratch.",
+    "roles": {
+      "ml": "OpenCV terrain perception with propagated uncertainty, stress-tested with seeded Monte Carlo P10/P50/P90 studies.",
+      "ai": "AI planning (A*, D* Lite, CBS, behaviour tree) where the LLM only narrates the computed risk report.",
+      "backend": "Postgres job queue, Prometheus metrics and 416 tests behind planners whose repairs cut node expansions 97–99%."
+    },
+    "stack": [
+      "Python",
+      "FastAPI",
+      "OpenCV",
+      "React",
+      "three.js",
+      "PostgreSQL",
+      "Blender"
+    ],
+    "repo": "https://github.com/IshaanS0112/AstraSynth",
+    "featured": true,
+    "metrics": [
+      {
+        "value": "97–99%",
+        "label": "fewer expansions (D* Lite)",
+        "short": "fewer expansions"
+      },
+      {
+        "value": "298 → 62 ms",
+        "label": "warm A* on 192², bit-identical",
+        "short": "warm A* on 192²"
+      },
+      {
+        "value": "416",
+        "label": "tests incl. property tests",
+        "short": "tests"
+      },
+      {
+        "value": "35",
+        "label": "bugs documented"
+      }
+    ]
+  },
+  {
+    "slug": "autodeployx",
+    "name": "AutoDeployX",
+    "domain": "CI/CD on AWS",
+    "claim": "CI/CD to AWS ECS Fargate that rolled back a deliberately broken deploy with zero downtime.",
+    "roles": {
+      "cloud": "CI/CD to AWS ECS Fargate with OIDC, signed images and Terraform. A deliberately broken deploy rolled back with zero downtime.",
+      "pm": "23 decision records, each with the rejected alternative and its cost; every billable option priced and off by default (≈ $48/month)."
+    },
+    "stack": [
+      "Terraform",
+      "AWS ECS Fargate",
+      "GitHub Actions",
+      "OIDC",
+      "Trivy",
+      "cosign"
+    ],
+    "repo": "https://github.com/IshaanS0112/AutoDeployX",
+    "featured": true,
+    "metrics": [
+      {
+        "value": "0 s",
+        "label": "downtime in live rollback drill",
+        "short": "rollback downtime"
+      },
+      {
+        "value": "9",
+        "label": "Terraform modules"
+      },
+      {
+        "value": "23",
+        "label": "ADRs with rejected alternatives",
+        "short": "design records (ADRs)"
+      },
+      {
+        "value": "≈ $48",
+        "label": "per month, default stack"
+      }
+    ]
+  },
+  {
+    "slug": "finsight-360",
+    "name": "FinSight 360",
+    "domain": "Financial analytics",
+    "claim": "Financial analysis with a multi-agent LLM memo that can't invent a figure, and models that flag disagreement instead of averaging it.",
+    "roles": {
+      "ai": "Multi-agent research memo where every figure is checked against computed data. A test injects a fake number and asserts it is cut.",
+      "backend": "FastAPI service running six independent models with deterministic fallbacks: an LLM outage changes prose, never a number. 329 tests."
+    },
+    "stack": [
+      "Python",
+      "FastAPI",
+      "NumPy",
+      "SciPy",
+      "React"
+    ],
+    "repo": "https://github.com/IshaanS0112/FinSight-360",
+    "featured": true,
+    "metrics": [
+      {
+        "value": "329",
+        "label": "tests"
+      },
+      {
+        "value": "6",
+        "label": "independent risk & valuation models",
+        "short": "risk & value models"
+      },
+      {
+        "value": "3",
+        "label": "real companies analysed",
+        "short": "real companies"
+      },
+      {
+        "value": "1.30 / 3.16",
+        "label": "solved vs naive default distance"
+      }
+    ]
+  },
+  {
+    "slug": "alpharisk-iq",
+    "name": "AlphaRisk IQ",
+    "domain": "Risk analytics",
+    "claim": "Risk analytics API with out-of-sample backtesting. Found a textbook rule about tail risk only holds above ~97.5% confidence.",
+    "roles": {
+      "backend": "Risk API on FastAPI + PostgreSQL with 156 tests, many asserting closed-form results rather than recorded values.",
+      "ai": "LLM narrative over a structured context, with a deterministic fallback that always produces the full report."
+    },
+    "stack": [
+      "Python",
+      "FastAPI",
+      "PostgreSQL",
+      "React",
+      "Docker"
+    ],
+    "repo": "https://github.com/IshaanS0112/AlphaRisk-IQ",
+    "featured": false,
+    "metrics": [
+      {
+        "value": "+69%",
+        "label": "historical over parametric VaR at 99%"
+      },
+      {
+        "value": "0.89×",
+        "label": "param/hist VaR at 95%"
+      },
+      {
+        "value": "156",
+        "label": "tests, many vs closed forms"
+      },
+      {
+        "value": "~17%",
+        "label": "Sortino convention gap"
+      }
+    ]
+  },
+  {
+    "slug": "strategysphere",
+    "name": "StrategySphere",
+    "domain": "Decision analytics",
+    "claim": "Backtested its own strategy verdict on 2,979 company-years, then published the negative result.",
+    "roles": {
+      "ai": "LLM narration from a frozen context through any OpenAI-compatible endpoint; invented citations are dropped and counted.",
+      "backend": "46 API operations, RFC 9457 errors, an N+1 fix (13 → 3 queries) and 545 tests that need no DB or network.",
+      "pm": "SWOT, GE-McKinsey and Five Forces scored against 6,085 SEC filers, then a published backtest showing the verdict doesn't predict growth."
+    },
+    "stack": [
+      "Python",
+      "FastAPI",
+      "SQLAlchemy",
+      "Alembic",
+      "React"
+    ],
+    "repo": "https://github.com/IshaanS0112/StrategySphere",
+    "featured": false,
+    "metrics": [
+      {
+        "value": "545",
+        "label": "tests, no DB or network"
+      },
+      {
+        "value": "6,085",
+        "label": "EDGAR filers benchmarked"
+      },
+      {
+        "value": "13 → 3",
+        "label": "queries after N+1 fix"
+      },
+      {
+        "value": "18.7×",
+        "label": "faster benchmark cache"
+      }
+    ]
+  },
+  {
+    "slug": "funnelscope",
+    "name": "FunnelScope",
+    "domain": "Product analytics",
+    "claim": "4.3M GA4 events: 85% of lost shoppers leave at one step, and the expected mobile gap was noise.",
+    "roles": {
+      "pm": "Found where 85% of lost shoppers leave, sized the fix (≤ $41k), ranked options with RICE and designed the A/B test.",
+      "ml": "Funnel on 4.3M events validated two ways, then Holm-corrected tests: the expected mobile gap was noise (p = 0.27)."
+    },
+    "stack": [
+      "BigQuery SQL",
+      "Python",
+      "pandas",
+      "statsmodels"
+    ],
+    "repo": "https://github.com/IshaanS0112/FunnelScope",
+    "featured": false,
+    "metrics": [
+      {
+        "value": "4.3M",
+        "label": "raw events analysed"
+      },
+      {
+        "value": "81.9%",
+        "label": "drop at view → cart"
+      },
+      {
+        "value": "1.8×",
+        "label": "returning vs new conversion"
+      },
+      {
+        "value": "≤ $41k",
+        "label": "sized opportunity"
+      }
+    ]
+  },
+  {
+    "slug": "hpc-vision",
+    "name": "HPC-Vision",
+    "domain": "GPU computing",
+    "claim": "Matrix multiply across Serial, OpenMP, OpenCL and CUDA. Efficiency drops from 98% to 73% because memory bandwidth runs out.",
+    "roles": {
+      "ml": "CUDA kernels (naive and shared-memory tiled) against OpenMP and OpenCL, measuring where speedup stops and why."
+    },
+    "stack": [
+      "C",
+      "CUDA",
+      "OpenCL",
+      "OpenMP",
+      "Python"
+    ],
+    "repo": "https://github.com/IshaanS0112/HPC-Vision",
+    "featured": false,
+    "metrics": [
+      {
+        "value": "5.0–6.3×",
+        "label": "OpenMP speedup, 8 threads"
+      },
+      {
+        "value": "98% → 73%",
+        "label": "efficiency, 4T → 8T"
+      },
+      {
+        "value": "27.1 → 5.4 s",
+        "label": "N=2048 serial → OpenMP"
+      }
+    ]
+  }
+]
