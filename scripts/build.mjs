@@ -37,7 +37,7 @@ ${ringCss}
 <text x="62" y="74" font-family="${MONO}" font-size="14" letter-spacing="1.6" fill="${t.muted}">BACKEND · AI/ML · CLOUD &amp; DEVOPS · PRODUCT</text>
 <text x="46" y="140" font-family="${SANS}" font-size="56" font-weight="600" letter-spacing="-1.5" fill="${t.text}">Ishaan Singh</text>
 <text x="48" y="186" font-family="${SANS}" font-size="24" fill="${t.muted}">I build systems where the numbers have to hold up.</text>
-<text x="48" y="246" font-family="${MONO}" font-size="15" fill="${t.subtle}">$ <tspan fill="${t.muted}">11 projects · 2,500+ tests · every metric measured</tspan><tspan class="cap" fill="${t.accent}"> ▍</tspan></text>
+<text x="48" y="246" font-family="${MONO}" font-size="15" fill="${t.subtle}">$ <tspan fill="${t.muted}">12 projects · 2,500+ tests · every metric measured</tspan><tspan class="cap" fill="${t.accent}"> ▍</tspan></text>
 </svg>`;
 }
 

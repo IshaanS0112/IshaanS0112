@@ -41,7 +41,7 @@ I build backend, AI/ML and cloud systems, and I try to make each repository show
 </tr>
 </table>
 
-**Also:** [StrategySphere](https://github.com/IshaanS0112/StrategySphere) (LLM narration from a frozen context; invented citations dropped and counted) · [FunnelScope](https://ishaans0112.github.io/FunnelScope/) (4.3M GA4 events → RICE-ranked fix and A/B test design) · [TradeArenaX](https://github.com/IshaanS0112/TradeArenaX) (event-driven matching engine, 555 tests) · [AlphaRisk-IQ](https://github.com/IshaanS0112/AlphaRisk-IQ) (risk API with out-of-sample backtests) · [HPC-Vision](https://github.com/IshaanS0112/HPC-Vision) (CUDA vs OpenMP vs OpenCL)
+**Also:** [StrategySphere](https://github.com/IshaanS0112/StrategySphere) (LLM narration from a frozen context; invented citations dropped and counted) · [FunnelScope](https://ishaans0112.github.io/FunnelScope/) (4.3M GA4 events → RICE-ranked fix and A/B test design) · [TradeArenaX](https://github.com/IshaanS0112/TradeArenaX) (event-driven matching engine, 555 tests) · [AlphaRisk-IQ](https://github.com/IshaanS0112/AlphaRisk-IQ) (risk API with out-of-sample backtests) · [HPC-Vision](https://github.com/IshaanS0112/HPC-Vision) (CUDA vs OpenMP vs OpenCL) · [TACO](https://ishaansingh.vercel.app/work/taco) (ICMR-funded ESP32 early-warning monitor for tracheostomy blockage, fusing four sensors)
 
 ### Toolbox
 
